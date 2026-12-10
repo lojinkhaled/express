@@ -1,0 +1,17 @@
+{
+  "user@email.com": {
+    "name": "User 1",
+    "age": 27,
+    "email": "user@email.com"
+  },
+  "use@email.com": {
+    "name": "User 2",
+    "age": 28,
+    "email": "use@email.com"
+  },
+  "userr@email.com": {
+    "name": "User 5",
+    "age": 38,
+    "email": "userr@email.com"
+  }
+}

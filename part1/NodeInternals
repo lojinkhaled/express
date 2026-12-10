@@ -1,0 +1,22 @@
+====================question1=============
+The Event Loop is
+ responsible for managing asynchronous callbacks in Node.js
+  It checks if the Call Stack is empty, and when it is, it executes the callbacks of completed asynchronous operations
+  This allows Node.js to handle multiple tasks without blocking the main thread.
+  ==================question2===========
+  libuv is used by node.js to provide i/o operation eventloop and worker thread 
+  Libuv has two major responsibilities:
+Managing asynchronous I/O using operating-system mechanisms.
+Providing a Thread Pool for operations that need background workers.
+  ==================question3==========
+Node.js asynchronous operations to the operating system or Libuv. When the operation finishes, the Event Loop executes its callback without blocking the main thread.
+==================question4===========
+Call Stack: Executes JavaScript functions
+Event Queue: Holds callbacks waiting to be executed
+Event Loop: Checks the Call Stack and manages when callbacks are executed
+==================question5===========
+The Thread Pool is a group of worker threads managed by Libuv to handle time-consuming operations. Its default size is 4
+
+==================question6===========
+
+Blocking code waits for an operation to finish before executing the next code, non-blocking code allows Node.js to continue executing without waiting.
